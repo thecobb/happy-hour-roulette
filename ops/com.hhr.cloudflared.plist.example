@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>com.hhr.cloudflared</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>__CLOUDFLARED_BIN__</string>
+    <string>tunnel</string>
+    <string>--config</string>
+    <string>/Users/__MACOS_USERNAME__/.cloudflared/happy-hour-roulette.yml</string>
+    <string>run</string>
+    <string>happy-hour-roulette</string>
+  </array>
+  <key>RunAtLoad</key>
+  <true/>
+  <key>KeepAlive</key>
+  <true/>
+  <key>ProcessType</key>
+  <string>Interactive</string>
+  <key>StandardOutPath</key>
+  <string>__LOG_DIR__/tunnel.stdout.log</string>
+  <key>StandardErrorPath</key>
+  <string>__LOG_DIR__/tunnel.stderr.log</string>
+</dict>
+</plist>
+

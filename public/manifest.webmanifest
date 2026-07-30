@@ -1,0 +1,17 @@
+{
+  "name": "Happy Hour Roulette",
+  "short_name": "HHR NYC",
+  "description": "Let the wheel pick tonight's NYC happy hour spot.",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#fff8e9",
+  "theme_color": "#ff4b2b",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

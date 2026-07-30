@@ -1,0 +1,8 @@
+tunnel: __TUNNEL_UUID__
+credentials-file: /Users/__MACOS_USERNAME__/.cloudflared/__TUNNEL_UUID__.json
+
+ingress:
+  - hostname: roulette.example.com
+    service: http://127.0.0.1:3000
+  - service: http_status:404
+
